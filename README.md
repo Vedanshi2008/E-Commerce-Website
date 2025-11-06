@@ -7,7 +7,7 @@ It is developed as part of a **Minor Project** and hosted on **GitHub** for vers
 ---
 
 ## 🚀 Live Demo
-🔗 **Netlify Link:** (https://jovial-blancmange-87563b.netlify.app/)
+🔗 **Netlify Link:** https://eshopingapp.netlify.app/
 
 ---
 
